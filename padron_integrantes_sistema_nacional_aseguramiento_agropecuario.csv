@@ -1,0 +1,628 @@
+clave,nombre_fondo,estado,municipio
+1,Fondo de Aseguramiento Agricola Trabajo Union y Progreso,Michoacan,La Piedad
+2,Fondo de Aseguramiento Agropecuario San Pedro Lagunillas,Nayarit,San Pedro Lagunillas
+4,Fondo de Aseguramiento Agricola Ascension,Chihuahua,Ascension
+5,Fondo de Aseguramiento Agricola Ing. Francisco Fraijo Rochin,Sinaloa,Ahome
+6,Fondo de Aseguramiento Agricola 4 Ejidos,Sinaloa,Ahome
+7,"Fondo de Aseguramiento Agricola del Rio Fuerte Sur, A. C.",Sinaloa,Ahome
+8,"Fondo de Aseguramiento Agricola del Fuerte, A.C.",Sinaloa,Ahome
+10,Fondo de Aseguramiento Agricola Colonias Nuevas,Baja California,Mexicali
+14,Fondo de Aseguramiento Agricola y Ganadero de Nayarit,Nayarit,Santiago Ixcuintla
+16,"Fondo de Aseguramiento Agricola Sumar, A. C.",Sinaloa,Guasave
+17,Fondo de Aseguramiento Agricola Valle del Rio Colorado,Sonora,San Luis Rio Colorado
+18,Fondo de Aseguramiento Agricola del Valle de Culiacan,Sinaloa,Culiacan
+23,Fondo de Aseguramiento Agricola Florentino Izaguirre Sanchez,Tamaulipas,Matamoros
+24,Fondo de Aseguramiento Agricola 18 de Marzo,Tamaulipas,Valle Hermoso
+25,Fondo de Aseguramiento Agricola el Sinaloense,Sinaloa,Culiacan
+26,Fondo de Aseguramiento Agricola 16 de Septiembre,Tamaulipas,Valle Hermoso
+27,Fondo de Aseguramiento Agricola Ing. Eduardo Chavez,Tamaulipas,Valle Hermoso
+29,Fondo de Aseguramiento Agricola Americo Villarreal Guerra,Tamaulipas,Gustavo Diaz Ordaz
+30,Fondo de Aseguramiento Agricola Productores Unidos del Norte,Tamaulipas,Valle Hermoso
+31,Fondo de Aseguramiento Agricola Santa Apolonia,Tamaulipas,Rio Bravo
+33,Fondo de Aseguramiento Agricola Lic. Adolfo Lopez Mateos,Sinaloa,Angostura
+34,Fondo de Aseguramiento Agricola Jose Antonio Simon Zamora,Sinaloa,Angostura
+35,Fondo de Aseguramiento Agricola Salvador Alvarado,Sinaloa,Salvador Alvarado
+36,Fondo de Aseguramiento Agricola Valle de Pericos,Sinaloa,Mocorito
+37,"Fondo de Aseguramiento Agropecuario de Vida Campesino y Conexos Ejidos Unidos de Huatabampo, A. C.",Sonora,Huatabampo
+38,Fondo de Aseguramiento Agricola Pro-Agro,Tamaulipas,Gustavo Diaz Ordaz
+40,Fondo de Aseguramiento Agricola del Norte,Tamaulipas,San Fernando
+41,Fondo de Aseguramiento Agricola Jose Espinoza Valencia,Sonora,Benito Juarez
+42,Fondo de Aseguramiento Agricola Ucamayo,Sonora,Navojoa
+43,Fondo de Aseguramiento Agricola Valle Hermoso,Tamaulipas,Valle Hermoso
+44,Fondo de Aseguramiento Progreso,Chihuahua,Delicias
+45,Fondo de Aseguramiento Agricola Delicias,Chihuahua,Delicias
+46,Fondo de Aseguramiento Agricola General Macario Gaxiola,Sinaloa,Navolato
+48,Fondo de Aseguramiento Agricola Rio Bravo,Tamaulipas,Rio Bravo
+50,Fondo de Aseguramiento Agricola Capital y Trabajo,Queretaro,Pedro Escobedo
+51,Fondo de Aseguramiento Agricola Grupo Agroindustrial de Tamaulipas.,Tamaulipas,Gustavo Diaz Ordaz
+52,Fondo de Aseguramiento Agricola Grupo Agroindustrial de Tamaulipas,Tamaulipas,Gustavo Diaz Ordaz
+55,Fondo de Aseguramiento Corerepe,Sinaloa,Ahome
+56,"Fondo de Aseguramiento Agricola Ejido Hermosillo, Colima y Mezquital de B.C.",Baja California,Mexicali
+59,Fondo de Aseguramiento Agricola Guasave,Sinaloa,Guasave
+60,Fondo de Aseguramiento Agricola Rio Fuerte,Sinaloa,Guasave
+61,Fondo de Aseguramiento Agricola Eugenio Rivera Delgado,Jalisco,Ahualulco de Mercado
+62,Fondo de Aseguramiento Agricola General Lazaro Cardenas,Sinaloa,Angostura
+65,Fondo de Aseguramiento Agricola Libertad,Sinaloa,Guasave
+66,Fondo de Aseguramiento Agricola Dr. Francisco Galvan Malo,Tamaulipas,Matamoros
+67,Fondo de Aseguramiento Agricola Ejidos Unidos de Guasave,Sinaloa,Guasave
+68,Fondo de Aseguramiento Agricola el Tamarindo,Sinaloa,Culiacan
+69,Fondo de Aseguramiento Agricola del Valle de Ameca,Jalisco,Ameca
+70,Fondo de Aseguramiento Agropecuario Dr. Belizario Dominguez Palencia,Chiapas,Tapachula
+71,Fondo de Aseguramiento Agricola Rio Sinaloa,Sinaloa,Guasave
+72,"Fondo de Aseguramiento Agropecuario la Perla del Desierto, A.C.",Chihuahua,Ojinaga
+78,Fondo de Aseguramiento Agricola la Esperanza,Tamaulipas,Rio Bravo
+80,Fondo de Aseguramiento Agricola 24 de Enero,Sinaloa,Angostura
+81,Fondo de Aseguramiento Agricola General Angel Flores,Sinaloa,Navolato
+82,Fondo de Aseguramiento Agricola Leopoldo Sanchez Celis,Sinaloa,Guasave
+83,Fondo de Aseguramiento Agricola General Emiliano Zapata,Sinaloa,Culiacan
+86,Fondo de Aseguramiento Agricola 29 de Noviembre del 76,Sonora,Navojoa
+87,Fondo de Aseguramiento Agricola Macario Martinez Martinez,Sonora,San Luis Rio Colorado
+88,Fondo de Aseguramiento Agricola Ignacio Cebreros Pandora,Sinaloa,Guasave
+89,Fondo de Aseguramiento Agricola Domingo Ledezma A.,Guanajuato,Valle de Santiago
+93,Fondo de Aseguramiento Agrícola Barobampo,Sinaloa,Ahome
+94,"Fondo de Aseguramiento Agricola Manuel Hoyos Garza, A.C.",Jalisco,San Martin Hidalgo
+95,"Fondo de Aseguramiento Agricola Capitan Jesus Raju, A. C.",Sonora,Guaymas
+96,"Fondo de Aseguramiento Agricola Productores Unidos Lazaro Cardenas, A. C.",Guanajuato,Penjamo
+99,Fondo de Aseguramiento Agricola Gabriel Gonzalez Armida,Tamaulipas,Matamoros
+104,Fondo de Aseguramiento Agricola Union de Ejidos Rio Bravo,Tamaulipas,Rio Bravo
+107,"Fondo de Aseguramiento Agricola Ucain, A. C.",Sonora,Cajeme
+109,Fondo de Aseguramiento Agricola Union Campesina del Municipio del Rio Bravo,Tamaulipas,Rio Bravo
+110,Fondo de Aseguramiento Agricola Regional del Norte de Sinaloa,Sinaloa,Ahome
+112,Fondo de Aseguramiento Agricola Profa. Guadalupe Flores de Suarez,Tamaulipas,Matamoros
+114,Fondo de Aseguramiento Agricola Productores Unidos del Valle de San Lorenzo,Sinaloa,Culiacan
+115,"Fondo de Aseguramiento Agropecuario Regional de Salamanca, A.C.",Guanajuato,Salamanca
+117,Fondo de Aseguramiento Agricola Fonagro Xxi,Tamaulipas,Valle Hermoso
+122,Fondo de Aseguramiento Agropecuario de Vida Campesino y Conexos a la Actividad Agropecuaria Agricultores de Anahuac,Nuevo Leon,Anahuac
+123,Fondo de Aseguramiento Agricola Grupo Cajeme,Sonora,Cajeme
+124,"Fondo de Aseguramiento Agricola Union de Sociedades de Produccion Rural del Sur de Sonora, A.C.",Sonora,Benito Juarez
+127,Fondo de Aseguramiento Agricola Unificacion y Progreso,Tamaulipas,Rio Bravo
+128,Fondo de Aseguramiento Agricola Union y Progreso de Cortazar,Guanajuato,Cortazar
+129,Fondo de Aseguramiento Agropecuario el Trebol,Chihuahua,Delicias
+131,"Fondo de Aseguramiento Agropecuario San Jose, A.C.",Sonora,Cajeme
+134,Fondo de Aseguramiento Agricola Grupo el Cautin,Tamaulipas,El Mante
+137,Fondo de Aseguramiento Agricola del Valle del Yaqui,Sonora,Cajeme
+138,Fondo de Aseguramiento Agricola Emiliano Zapata del Valle del Mayo,Sonora,Navojoa
+139,Fondo de Aseguramiento Agricola Alianza de Obregon,Sonora,Cajeme
+140,Fondo de Aseguramiento Agropecuario Basbacsa,Sonora,Etchojoa
+141,Fondo de Aseguramiento Agricola Fuerte-Mayo,Sonora,Huatabampo
+144,Fondo de Aseguramiento Agricola Riveras de Zula,Jalisco,Ocotlan
+145,Fondo de Aseguramiento Agricola del Noroeste de Sonora,Sonora,Hermosillo
+148,Fondo de Aseguramiento Agricola Productores Unidos del Noreste,Tamaulipas,Rio Bravo
+150,"Fondo de Aseguramiento Agricola Valle de Lerma, A.C.",Jalisco,La Barca
+153,"Fondo de Aseguramiento Agricola y Ganadero Cuenca Productiva de Plan Puebla, A. C.",Puebla,Puebla
+154,"Fondo de Aseguramiento Agricola Colonos Franciso Figueroa Mendoza, A.C.",Sonora,Hermosillo
+155,Fondo de Aseguramiento Agricola Regional del Valle,Sinaloa,Ahome
+156,Fondo de Aseguramiento Agricola del Rio Yaqui,Sonora,Cajeme
+157,Fondo de Aseguramiento Agricola Calle 700,Sinaloa,Guasave
+158,Fondo de Aseguramiento Agricola Sinaloa,Sinaloa,Ahome
+159,Fondo de Aseguramiento Agricola Las Filipinas,Sinaloa,Guasave
+160,"Fondo de Aseguramiento Agricola Margenes del Rio Fuerte, A.C.",Sinaloa,Ahome
+162,Fondo de Aseguramiento Agricola Cienega de Chapala,Michoacan,Briseñas
+163,"Fondo de Aseguramiento A. Arroceros de Colima, A. C.",Colima,Colima
+166,Fondo de Aseguramiento Agricola el Bernal,Tamaulipas,Gonzalez
+167,Fondo de Aseguramiento Agropecuario el Buen Valle,Tamaulipas,Tampico
+170,Fondo de Aseguramiento Agricola del Bacat,Sonora,Cajeme
+171,Fondo de Aseguramiento Agricola Maquipo,Sinaloa,Sinaloa
+173,Fondo de Aseguramiento Agricola Valle de Angostura,Sinaloa,Angostura
+175,Fondo de Aseguramiento Agricola San Rafael,Sinaloa,Guasave
+176,Fondo de Aseguramiento Agricola Union-Progreso,Sinaloa,Guasave
+177,Fondo de Aseguramiento Agricola Fray Junipero Serra,Nayarit,San Blas
+178,Fondo de Aseguramiento Agricola Union de Productores Emiliano Zapata del Norte de Nayarit,Nayarit,Tecuala
+179,Fondo de Aseguramiento Agrícola del Valle Verde Angostura,Sinaloa,Angostura
+180,Fondo de Aseguramiento Agricola Agricultores Unidos del Norte de Nayarit,Nayarit,Tecuala
+181,Fondo de Aseguramiento Agricola Agricultores Unidos de la Costa de Oro de Nayarit,Nayarit,Santiago Ixcuintla
+182,Fondo de Aseguramiento Agricola Espyga,Sinaloa,Culiacan
+183,Fondo de Aseguramiento Agricola Agroproductores Asociados de la Bahia,Nayarit,Bahia de Banderas
+184,"Fondo de Aseguramiento Agricola del Rio San Lorenzo de Culiacan Elota, A. C.",Sinaloa,Culiacan
+185,Fondo de Aseguramiento Agricola Campesinos Unidos de Villagran,Guanajuato,Villagran
+187,Fondo de Aseguramiento Agricola Productores Unidos de Irapuato,Guanajuato,Irapuato
+189,Fondo de Aseguramiento Agricola Ucaivysa,Sonora,Cajeme
+190,Fondo de Aseguramiento Agricola Productores Unidos del Municipio de Villagran,Guanajuato,Villagran
+191,"Fondo de Aseguramiento Agricola Campesinos Temporaleros de San Fernando, A.C.",Tamaulipas,San Fernando
+192,Fondo de Aseguramiento Agricola Agricultores Organizados Vicente Guerrero,Tamaulipas,San Fernando
+194,"Fondo de Aseguramiento Agricola Campo Abierto, A.C.",Tamaulipas,San Fernando
+198,Fondo de Aseguramiento Agricola Agroempresarios Unidos de Nayarit,Nayarit,Compostela
+199,Fondo de Aseguramiento Agricola Valle de Zapotitan,Jalisco,Jocotepec
+200,Fondo de Aseguramiento Agricola Grupo Yaqui,Sonora,Cajeme
+201,"Fondo de Aseguramiento Agricola Productores Asociados del Sur de Nayarit, A.C.",Nayarit,Ixtlan del Rio
+202,Fondo de Aseguramiento Agricola Agroproductores de Tlajomulco,Jalisco,Tlajomulco de Zuñiga
+205,Fondo de Aseguramiento Agricola Agroproductores Asociados del Sur de Jalisco,Jalisco,Zapotiltic
+206,Fondo de Aseguramiento Agricola Los Pinos,Tamaulipas,El Mante
+207,Fondo de Aseguramiento Agropecuario Malvinas,Tamaulipas,Tampico
+209,Fondo de Aseguramiento Agricola Dos Municipios Ahome-El Fuerte,Sinaloa,Ahome
+210,Fondo de Aseguramiento Agricola Tres Rios,Sinaloa,Culiacan
+211,"Fondo de Aseguramiento Agricola del Aric Pases, A. C.",Sonora,Cajeme
+212,Fondo de Aseguramiento Agricola Ucansa,Sonora,Navojoa
+213,Fondo de Aseguramiento Agricola Impulsora de Productores,Tamaulipas,Abasolo
+214,Fondo de Aseguramiento Agricola Union de Ejidos,Baja California Sur,Comondu
+217,"Fondo de Aseguramiento Agropecuario Rio Florido, A.C.",Chihuahua,Jimenez
+218,Fondo de Aseguramiento Agricola Productores de Mendez,Tamaulipas,Mendez
+219,"Fondo de Aseguramiento Agricola Guia del Porvenir, A.C.",Tamaulipas,San Fernando
+220,Fondo de Aseguramiento Agricola Punta de Alamos,Chihuahua,Buenaventura
+224,Fondo de Aseguramiento Agropecuario Fortschritt,Chihuahua,Cuauhtemoc
+226,Fondo de Aseguramiento Agricola el Mezquital,Guanajuato,Salamanca
+227,Fondo de Aseguramiento Agricola y Ganadero la Raza,Jalisco,Cuquio
+228,Fondo de Aseguramiento Agricola Aztecas del Lerma,Jalisco,La Barca
+229,Fondo de Aseguramiento Agricola Fomento y Desarrollo Rural,Jalisco,Zapotlan el Grande
+234,Fondo de Aseguramiento Agricola Jalpa,Guanajuato,San Francisco del Rincon
+236,"Fondo de Aseguramiento Agricola Los Dos Valles, A. C.",Sinaloa,Guasave
+237,Fondo de Aseguramiento Agricola Plan de Ayala,Sinaloa,Angostura
+238,Fondo de Aseguramiento Agricola la Nueva Semilla,Sinaloa,Guasave
+239,Fondo de Aseguramiento Agricola Azteca,Baja California,Mexicali
+240,Fondo de Aseguramiento Agropecuario Campesinos Unidos,San Luis Potosi,Ebano
+242,Fondo de Aseguramiento Agricola Productores Unidos,Sonora,Cajeme
+243,Fondo de Aseguramiento Agricola Tamaulipeco,Tamaulipas,El Mante
+244,Fondo de Aseguramiento Agricola Socoada,Sonora,Huatabampo
+246,Fondo de Aseguramiento Agricola Vida Campesina,Sinaloa,Elota
+247,Fondo de Aseguramiento Agricola Probaj,Guanajuato,Leon
+248,Fondo de Aseguramiento Agricola Productores Zalamea,Jalisco,La Barca
+249,"Fondo de Aseguramiento Agricola Granero de la Barca, Jalisco, A.C.",Jalisco,La Barca
+250,Fondo de Aseguramiento Agricola del Modulo Valle,Guanajuato,Valle de Santiago
+252,Fondo de Aseguramiento Agricola Fincomapru,Jalisco,Zapopan
+253,Fondo de Aseguramiento Agricola Amado Nervo,Nayarit,Santa Maria del Oro
+254,"Fondo de Aseguramiento Agropecuario Betty, A.C.",Tamaulipas,Gonzalez
+256,Fondo de Aseguramiento Agricola Productores del Futuro,Sonora,Benito Juarez
+257,"Fondo de Aseguramiento Agricola de Coatepec, A.C.",Veracruz,Coatepec
+258,Fondo de Aseguramiento Agricola Uares - Guasave,Sinaloa,Guasave
+259,"Fondo de Aseguramiento Caðero, C.N.P.R. de Panuco Veracruz",Veracruz,Panuco
+260,Fondo de Aseguramiento Agricola de Huatabampo,Sonora,Huatabampo
+261,Fondo de Aseguramiento Agricola Citricultores de Nuevo Leon,Nuevo Leon,Montemorelos
+262,Fondo de Aseguramiento Agricola Heroes del Campo,Tamaulipas,Mendez
+263,"Fondo de Aseguramiento Agricola Productores de Praxedis Balboa, A. C.",Tamaulipas,San Fernando
+264,Fondo de Aseguramiento Agricola la Mesilla,Chihuahua,Ascension
+265,Fondo de Aseguramiento Agricola Navobampo,Sonora,Navojoa
+266,Fondo de Aseguramiento Agricola Valle de Tuxpan Jalisco,Jalisco,Tuxpan
+267,Fondo de Aseguramiento Agricola Altercampo,Tamaulipas,San Fernando
+268,"Fondo de Aseguramiento Agricola de Cafe de Nayarit, A. C.",Nayarit,Xalisco
+269,Fondo de Aseguramiento Agricola el Nuevo Milenio,Sinaloa,Ahome
+270,Fondo de Aseguramiento Agricola Organizaciones Unidas Para el Progreso,Guanajuato,Valle de Santiago
+271,Fondo de Aseguramiento Agricola Triple Alianza,Guanajuato,Jaral del Progreso
+272,Fondo de Aseguramiento Agricola Productores Asociados del Humaya,Sinaloa,Culiacan
+273,Fondo de Aseguramiento Agricola Sinaloa Centro,Sinaloa,Salvador Alvarado
+274,Fondo de Aseguramiento Agropecuario Cafetalera Sierra Norte,Puebla,Xicotepec
+276,Fondo de Aseguramiento Agricola Copricom,Sonora,Cajeme
+279,"Fondo de Aseguramiento Ganadero Huasteco Potosino, A.C.",San Luis Potosi,Tamuin
+281,"Fondo de Aseguramiento Cañero Cenecista de Panuco, A.C.",Veracruz,Panuco
+282,Fondo de Aseguramiento Agricola Valle del Purificacion,Tamaulipas,Victoria
+283,"Fondo de Aseguramiento Acuicola Acuacultores de Guasave, A. C.",Sinaloa,Guasave
+284,Fondo de Aseguramiento Agricola Quistian y Asociados,Coahuila,San Pedro
+285,"Fondo de Aseguramiento Agricola Los Sauces, A.C.",Jalisco,La Barca
+286,"Fondo de Aseguramiento Agricola Badri, A.C.",Coahuila,San Pedro
+287,"Fondo de Aseguramiento Agricola Productores Unidos de la Region Guayangareo, A. C.",Michoacan,Alvaro Obregon
+289,Fondo de Aseguramiento Agricola Valle de Los Pioneros,Michoacan,Jose Sixto Verduzco
+290,Fondo de Aseguramiento Agricola Cuna de Hidalgo,Guanajuato,Penjamo
+291,Fondo de Aseguramiento Productores de Cebada de Singuilucan,Hidalgo,Singuilucan
+292,Fondo de Aseguramiento Agricola Asociacion Campesina de Los Llanos de Apan,Hidalgo,Apan
+293,Fondo de Aseguramiento Agricola Santa Fe,Guanajuato,Salamanca
+294,Fondo de Aseguramiento Agricola Cuatro Caminos,Sinaloa,Navolato
+296,Fondo de Aseguramiento Citricola General Pedro J. Mendez,Tamaulipas,Victoria
+297,Fondo de Aseguramiento Agricola Finca Lazaro Cardenas,Sinaloa,Guasave
+298,Fondo de Aseguramiento Agricola la Hacienda,Tamaulipas,Matamoros
+299,Fondo de Aseguramiento Agricola Rio Culiacan,Sinaloa,Navolato
+300,Fondo de Aseguramiento Agropecuario Valle del Pilon,Tamaulipas,San Carlos
+301,Fondo de Aseguramiento Ganadero Alpura,Estado de Mexico,Cuautitlan
+302,Fondo de Aseguramiento Agricola Lazaro Cardenas,Tamaulipas,Valle Hermoso
+303,"Fondo de Aseguramiento Agricola el Saucito No. 1, A. C.",Tamaulipas,San Fernando
+304,Fondo de Aseguramiento Agricola Productores Unidos del Frente,Sinaloa,Guasave
+305,Fondo de Aseguramiento Agricola Nuevo Bagdad,Tamaulipas,Matamoros
+306,Fondo de Aseguramiento Agricola Rio Grande,Tamaulipas,Matamoros
+307,"Fondo de Aseguramiento Agricola el Rancho, A.C.",Guanajuato,Irapuato
+308,Fondo de Aseguramiento Agricola Perlav,Durango,Gomez Palacio
+309,Fondo de Aseguramiento Agricola Bajio Productivo,Guanajuato,Penjamo
+310,"Fondo de Aseguramiento Agricola de la Laguna, A. C.",Coahuila,San Pedro
+311,"Fondo de Aseguramiento Agricola el Capulin, A.C.",Chihuahua,Nuevo Casas Grandes
+312,Fondo de Aseguramiento Productores de Maiz del Valle de Mezquital,Hidalgo,Mixquiahuala de Juarez
+313,Fondo de Aseguramiento Agricola Agricultores Unidos del Valle de Mezquital,Hidalgo,Tlaxcoapan
+314,Fondo de Aseguramiento Productores Protepa y Asociados,Hidalgo,Francisco I. Madero
+315,Fondo de Aseguramiento Ejidos Unidos del Valle,Hidalgo,Tlahuelilpan
+316,Fondo de Aseguramiento Agricola Cebaderos de Puebla,Puebla,Libres
+317,Fondo de Aseguramiento Agricola del Pacifico,Sinaloa,Navolato
+318,Fondo de Aseguramiento Agricola Tazajal,Sinaloa,Salvador Alvarado
+319,Fondo de Aseguramiento Agricola de la Mixteca,Puebla,Izucar de Matamoros
+320,Fondo de Aseguramiento Agricola Protege,Sinaloa,Culiacan
+321,Fondo de Aseguramiento Agropecuario Tecnoseguros,Chiapas,Villaflores
+322,Fondo de Aseguramiento Agricola Agroplus,Sinaloa,Angostura
+323,Fondo de Aseguramiento Agricola Buen Horizonte,Guanajuato,Valle de Santiago
+324,Fondo de Aseguramiento Agricola San Alfonso,Sinaloa,Guasave
+325,Fondo de Aseguramiento Agricola Agronomos del Norte de Sinaloa,Sinaloa,Ahome
+326,Fondo de Aseguramiento Agricola Aarfs,Sinaloa,Ahome
+327,"Fondo de Aseguramiento Agropecuario de Guerrero, A.C.",Guerrero,Pungarabato
+328,Fondo de Aseguramiento Agricola Valle de Quila,Sinaloa,Culiacan
+329,Fondo de Aseguramiento Agricola Asterra,Sinaloa,Ahome
+330,"Fondo de Aseguramiento Agricola Ejido el Yaqui, A.C.",Sonora,Cajeme
+331,Fondo de Aseguramiento Agricola Citricola del Noreste,Tamaulipas,Victoria
+332,Fondo de Aseguramiento Agricola el Tamysal,Tamaulipas,Reynosa
+334,Fondo de Aseguramiento Ganadero Regional de Tamaulipas,Tamaulipas,Victoria
+335,Fondo de Aseguramiento Agropecuario Nueva Viscaya,Durango,Ocampo
+336,"Fondo de Aseguramiento Agricola Productores del Centro y Norte de Tamaulipas, A. C.",Tamaulipas,San Fernando
+337,Fondo de Aseguramiento Agricola Agro Merco,Tamaulipas,Rio Bravo
+338,Fondo de Aseguramiento Agricola el Dorado,Baja California Sur,Comondu
+339,Fondo de Aseguramiento Agricola Productores del Noreste,Tamaulipas,Rio Bravo
+340,Fondo de Aseguramiento Agropecuario de Las Margenes del Rio Santiago,Nayarit,San Blas
+341,Fondo de Aseguramiento Union Ganadera Regional de Chihuahua,Chihuahua,Chihuahua
+342,Fondo de Aseguramiento Agricola la Herradura,Guanajuato,Penjamo
+343,Fondo de Aseguramiento Ganadero Regional de Tabasco,Tabasco,Centro
+344,Fondo de Aseguramiento Agricola San Joaquin,Guanajuato,Abasolo
+346,Fondo de Aseguramiento Agricola de Coahuila,Coahuila,Zaragoza
+347,Fondo de Aseguramiento Agricola Prodelbravo,Tamaulipas,Rio Bravo
+348,Fondo de Aseguramiento Agropecuario de Nuevo Leon,Nuevo Leon,Guadalupe
+349,Fondo de Aseguramiento Agricola la Amistad,Tamaulipas,Gonzalez
+350,"Fondo de Aseguramiento Agricola la Concepcion, A. C.",Puebla,Puebla
+351,Fondo de Aseguramiento Agricola el Valle y Las Pestañas,Chihuahua,Buenaventura
+352,"Fondo de Aseguramiento Agricola Campeche, A. C.",Campeche,Campeche
+353,"Fondo de Aseguramiento Agricola Camino Real, A. C.",Campeche,Hecelchakan
+354,"Fondo de Aseguramiento Agricola de Michoacan, A. C.",Michoacan,Uruapan
+355,Fondo de Aseguramiento Agropecuario Agroseguro de Los Llanos,Durango,Guadalupe Victoria
+356,"Fondo de Aseguramiento Agricola Hopelchen, A. C.",Campeche,Hopelchen
+357,"Fondo de Aseguramiento Agricola Productores de Hortalizas de Zacatecas, A.C.",Zacatecas,Fresnillo
+358,Fondo de Aseguramiento Agricola Cima,Hidalgo,Apan
+359,Fondo de Aseguramiento Agricola el Roble,Hidalgo,Apan
+360,Fondo de Aseguramiento Agropecuario Productores del Sotavento,Veracruz,Isla
+361,Fondo de Aseguramiento Agricola Regional de Occidente,Jalisco,Tlajomulco de Zuñiga
+362,"Fondo de Aseguramiento Agricola Modulo Cortazar, A. C.",Guanajuato,Cortazar
+363,Fondo de Aseguramiento Agropecuario Alianza Regional Bajio,Guanajuato,Irapuato
+364,Fondo de Aseguramiento San Salvador el Seco,Puebla,Chalchicomula de Sesma
+365,Fondo de Aseguramiento Agricola Monarca,Michoacan,Zamora
+366,Fondo de Aseguramiento Agricola de Productores de Maiz del Estado de Puebla A. C.,Puebla,Puebla
+367,Fondo de Aseguramiento Citricola Rio Santa Engracia,Tamaulipas,Victoria
+368,Fondo de Aseguramiento Agricola Graneros de Los Valles,Sinaloa,Guasave
+369,Fondo de Aseguramiento Agricola de Los Once Rios,Sinaloa,Culiacan
+370,"Fondo de Aseguramiento Forestal ""Much Anta Paka Al Malo O Cheo"", A.C.",Quintana Roo,Jose Maria Morelos
+371,Fondo de Aseguramiento Agricola Proagro Valle Faa,Guanajuato,Valle de Santiago
+372,Fondo de Aseguramiento Agricola Laguna de Malpais,Michoacan,Querendaro
+373,Fondo de Aseguramiento Ganadero Ganaderos de Nayarit,Nayarit,Tepic
+374,Fondo de Aseguramiento Agricola del Desierto de Sonora,Sonora,Hermosillo
+375,"Fondo de Aseguramiento Ganadero Nayarita, A.C.",Nayarit,Tepic
+376,Fondo de Aseguramiento Ganadero Porcicultores de Sonora,Sonora,Cajeme
+377,Fondo de Aseguramiento Agricola 21 de Octubre,Nayarit,Tepic
+378,Fondo de Aseguramiento Agricola San Felipe 1,Tamaulipas,Matamoros
+379,Fondo de Aseguramiento Agricola del Valle de Tecocomulco - Cuautepec,Hidalgo,Cuautepec de Hinojosa
+380,Fondo de Aseguramiento Agricola Coacamex,Campeche,Hopelchen
+381,Fondo de Aseguramiento Agricola Productores de Ahualulco,Jalisco,Ahualulco de Mercado
+382,Fondo de Aseguramiento Agricola Valle de el Colomo,Colima,Manzanillo
+383,"Fondo de Aseguramiento Agricola la Muralla, A.C.",Coahuila,San Pedro
+384,Fondo de Aseguramiento Agricola Region Calpulalpan,Tlaxcala,Calpulalpan
+385,Fondo de Aseguramiento Agricola la Laguna de Mayran,Coahuila,San Pedro
+386,Fondo de Aseguramiento Ganadero Chiapas-Campeche,Chiapas,Comitan de Dominguez
+387,"Fondo de Aseguramiento Agropecuario el Sembrador, A.C.",Puebla,Chignahuapan
+388,Fondo de Aseguramiento Agricola Don Cosme Moran,Jalisco,Cihuatlan
+389,Fondo de Aseguramiento Agricola Sorgueros de Oriente,Morelos,Tepalcingo
+390,"Fondo de Aseguramiento Agricola ""Agricultura del Bajio""",Guanajuato,Valle de Santiago
+391,Fondo de Aseguramiento Ganadero Agroseguros de Chiapas,Chiapas,Tonala
+392,Fondo de Aseguramiento Agricola Finrural Oriente,Morelos,Jonacatepec
+393,Fondo de Aseguramiento Agropecuario y Conexos Productores Poniente Centro,Morelos,Yautepec
+394,Fondo de Aseguramiento Agricola Tepatoche 18 de Marzo,Sinaloa,Guasave
+395,Fondo de Aseguramiento Agricola Santiago,Sinaloa,Ahome
+396,Fondo de Aseguramiento Agricola de Navolato,Sinaloa,Navolato
+397,Fondo de Aseguramiento Citricultores Ejidales de Tamaulipas,Tamaulipas,Victoria
+398,Fondo de Aseguramiento Agricola Costa Coahuayana,Michoacan,Coahuayana
+399,Fondo de Aseguramiento Agricola Integran,Tamaulipas,Valle Hermoso
+400,Fondo de Aseguramiento Agricola Tamaholipa,Tamaulipas,Victoria
+401,Fondo de Aseguramiento Agricola Unipro,Chihuahua,Cuauhtemoc
+402,Fondo de Aseguramiento Agricola Agroproductores Unidos Zacatecas Norte,Zacatecas,Sombrerete
+403,Fondo de Aseguramiento Agricola de Frutas y Hortalizas de Caborca,Sonora,Caborca
+404,Fondo de Aseguramiento Agricola Productores de Hortalizas de Nuevo Leon,Nuevo Leon,General Escobedo
+405,Fondo de Aseguramiento Agropecuario del Oriente,Puebla,Puebla
+407,Fondo de Aseguramiento Agricola Los Alisos,Sinaloa,Guasave
+408,Fondo de Aseguramiento Agricola Proteccion de Riesgo Agropecuario,Puebla,Cuyoaco
+409,Fondo de Aseguramiento Agricola Productores de Mango de la Zona Oriente del Istmo,Oaxaca,Chahuites
+410,Fondo de Aseguramiento Agropecuario del Altiplano,Tlaxcala,Tlaxco
+411,Fondo de Aseguramiento Agricola Amigos del Valle,Colima,Tecoman
+412,Fondo de Aseguramiento Agropecuario de Productores Asociados,Campeche,Campeche
+413,"Fondo de Aseguramiento Agricola y Ganadero del Estado de Yucatan, A.C.",Yucatan,Merida
+414,Fondo de Aseguramiento de Productores de Agave Azul del Sur de Tamaulipas,Tamaulipas,El Mante
+416,Fondo de Aseguramiento Agropecuario Integral del Sur,Chiapas,Tuxtla Gutierrez
+417,Fondo de Aseguramiento Agricola Productos Rio Sinaloa,Sinaloa,Guasave
+418,Fondo de Aseguramiento Agricola y Rural el Huizache,San Luis Potosi,Matehuala
+419,Fondo de Aseguramiento Agricola Citroagro del Noreste,Tamaulipas,Victoria
+420,Fondo de Aseguramiento de Productores de Granos de Coahuila,Coahuila,Nava
+421,Fondo de Aseguramiento Agricola Miguel Aleman,Tamaulipas,Miguel Aleman
+422,Fondo de Aseguramiento Agricola Productores de Horticolas de Cadereyta N.L.,Nuevo Leon,Montemorelos
+423,Fondo de Aseguramiento Agricola Unidos Para Producir Trigo,Sonora,Hermosillo
+424,Fondo de Aseguramiento Agricola Altech,Guanajuato,Irapuato
+425,Fondo de Aseguramiento Ganadero de Guanajuato,Guanajuato,Irapuato
+426,Fondo de Aseguramiento Ganaderos de Quintana Roo,Quintana Roo,Othon P. Blanco
+427,Fondo de Aseguramiento Acuicola de Sonora,Sonora,Hermosillo
+428,Fondo de Aseguramiento Ganadero de la Region Lagunera,Coahuila,Torreon
+429,Fondo de Aseguramiento Agricola Purp,Sinaloa,Guasave
+430,Fondo de Aseguramiento Cañero Cenecista de Panuco,Veracruz,Panuco
+431,Fondo de Aseguramiento Agricola Rumbo Nuevo,Tamaulipas,Valle Hermoso
+432,Fondo de Aseguramiento Agricola Agrovizion,Baja California,Mexicali
+433,Fondo de Aseguramiento Agropecuario y Rural Engordadores de Ganado Bovino del Noreste,Nuevo Leon,Monterrey
+434,Fondo de Aseguramiento Ganadero Certidumbre,Sonora,Cajeme
+435,Fondoo de Aseguramiento Agricola Fibracel,Tamaulipas,Tampico
+436,Fondo de Aseguramiento Agricola Tetabiate Indigena E.S.,Sonora,Cajeme
+437,Fondo de Aseguramiento Agricola la Capilla de Tamaulipas,Tamaulipas,Valle Hermoso
+438,Fondo de Aseguramiento Agricola Llano Blanco,Sonora,Caborca
+439,Fondo de Aseguramiento Agricola de Productores Unidos en el Esfuerzo,Sonora,Huatabampo
+440,Fondo de Aseguramiento Pecuario del Golfo,San Luis Potosi,Tamuin
+441,Fondo de Aseguramiento Agricola la Alianza Nueva Laguna,Coahuila,San Pedro
+442,Fondo de Aseguramiento Agricola Fersi de la Laguna,Coahuila,Torreon
+443,Fondo de Aseguramiento Agricola Durango Sur,Durango,Vicente Guerrero
+444,Fondo de Aseguramiento Agricola Revolucion Verde,Coahuila,San Pedro
+445,Fondo de Aseguramiento Agricola del Sureste,Campeche,Campeche
+446,Fondo de Aseguramiento Agrique Manejo Integral de Riesgos Agropecuarios,Queretaro,Pedro Escobedo
+447,"Fondo de Aseguramiento Agricola Valle, Sierra y Costa de Jalisco",Jalisco,Ameca
+448,Fondo de Aseguramiento Agricola la Ley del Agricultor,Sinaloa,Guasave
+449,Fondo de Aseguramiento Yumil Kanan Kulcheo,Quintana Roo,Othon P. Blanco
+500,Fondo de Aseguramiento Agricola de Pequeños Propietarios del Ingenio Plan de San Luis,San Luis Potosi,Ciudad Valles
+501,Fondo de Aseguramiento Agricola Coahuilteco,Coahuila,Parras
+502,Fondo de Aseguramiento Agricola Esteban Valenzuela Garcia,Sinaloa,Ahome
+503,"Fondo de Aseguramiento Agricola Esperanza, Trabajo y Amor a la Tierra",Coahuila,San Pedro
+504,Fondo de Aseguramiento Agricola Productores Calentanos,Guerrero,Pungarabato
+505,Fondo de Aseguramiento Agricola Aavyac F.A,Sonora,Cajeme
+506,Fondo de Aseguramiento Agricola el Caurara,Sonora,Etchojoa
+507,Fondo de Aseguramiento Agricola Paquime,Chihuahua,Nuevo Casas Grandes
+508,Fondo de Aseguramiento Agropecuario de Coahuila Foaagro,Coahuila,Saltillo
+509,Fondo de Aseguramiento Agricola Seguro-Gana,Tamaulipas,Rio Bravo
+510,Fondo de Aseguramiento Nacional Agropecuario y Rural,Ciudad de Mexico,Miguel Hidalgo
+511,Fondo de Aseguramiento Dispersores de Riesgos de Tamaulipas,Tamaulipas,Valle Hermoso
+512,Fondo de Aseguramiento Agricola San Juan de Tamaulipas,Tamaulipas,Valle Hermoso
+513,Fondo de Aseguramiento Agropecuario Productores de Zonas Marginadas,Chiapas,Cintalapa
+514,Fondo de Aseguramiento Agricola Nuevo Progreso Rosas Tlahualilo,Durango,Tlahualilo
+515,Fondo de Aseguramiento Agricola Fogones en Crecimiento,Jalisco,Tenamaxtlan
+516,Fondo de Aseguramiento Agricola Los Graneros,Sinaloa,Guasave
+517,Fondo de Aseguramiento Agricola Cerro Viejo,Jalisco,Tlajomulco de Zuñiga
+518,Fondo de Aseguramiento Agricola Fuerza de Ixtlahuacan,Jalisco,Ixtlahuacan del Rio
+519,Fondo de Aseguramiento Agricola Caðeros Unidos del Estado de Morelos,Morelos,Zacatepec
+520,Fondo de Aseguramiento Agricola de la Asociacion del Rio San Lorenzo,Sinaloa,Culiacan
+521,Fondo de Aseguramiento de Porcicultores del Noreste,Nuevo Leon,Monterrey
+522,Fondo de Aseguramiento de Los Ganaderos Organizados del Norte de Veracruz,Veracruz,Tuxpan
+523,Fondo de Aseguramiento Agricola Respaldo Productivo,Guerrero,Iguala de la Independencia
+525,Fondo de Aseguramiento Agricola la Cosecha,Tamaulipas,Valle Hermoso
+526,Fondo de Aseguramiento Agricola del Tropico,Veracruz,Martinez de la Torre
+527,Fondo de Aseguramiento Agricola el Nepo Produce,Nayarit,Santiago Ixcuintla
+528,Fondo de Aseguramiento Agricola Bryson 19 de Marzo,Sonora,Hermosillo
+529,Fondo de Aseguramiento Ganadero Union Ganadera,Chiapas,Palenque
+530,Fondo de Aseguramiento Agricola Impulsora de Nayarit,Nayarit,Tuxpan
+531,Fondo de Aseguramiento Agropecuario el Sueño,Sinaloa,Mazatlan
+532,Fondo de Aseguramiento Agricola Villarreal Ramirez,Durango,Gomez Palacio
+537,Fondo de Aseguramiento Agropecuario Manitoba,Chihuahua,Cuauhtemoc
+538,Fondo de Aseguramiento Agricola Loma de Santa Cruz de San Fernando,Tamaulipas,San Fernando
+540,Fondo de Aseguramiento Agricola del Guadiana,Durango,Durango
+541,Fondo de Aseguramiento Acuicola de Camaron Faac,Sinaloa,Ahome
+542,Fondo de Aseguramiento Agropecuario Productores de Nuevo Leon,Nuevo Leon,Montemorelos
+543,Fondo de Aseguramiento Agricola Laguna de San Marcos,Jalisco,Zacoalco de Torres
+544,Fondo de Aseguramiento Ganadero Para Los Productores Veracruzanos,Veracruz,Boca del Rio
+545,Fondo de Aseguramiento Agricola la Costa,Tamaulipas,Tampico
+546,Fondo de Aseguramiento Agropecuario Agrigan,Tlaxcala,Calpulalpan
+547,Fondo de Aseguramiento Ganadero Para el Fomento Agropecuario,Jalisco,Lagos de Moreno
+549,Fondo de Aseguramiento Ganadero Costa Sierra,Guerrero,Tecpan de Galeana
+550,Fondo de Aseguramiento Agricola de Sotavento,Veracruz,Veracruz
+551,Fondo de Aseguramiento Ganadero Ueges,Sonora,Hermosillo
+552,Fondo de Aseguramiento Agricola Region Fronteriza Sur,Chiapas,Comitan de Dominguez
+553,Fondo de Aseguramiento Agricola Redelg,Nuevo Leon,Montemorelos
+554,Fondo de Aseguramiento Agricola Cañeros de la Cnc Ipsl,San Luis Potosi,Ciudad Valles
+556,Fondo de Aseguramiento Agricola del Golfo,Veracruz,San Rafael
+557,Fondo de Aseguramiento Agropecuario del Pacifico,Guerrero,Acapulco de Juarez
+558,Fondo de Aseguramiento Agricola Perez Cabanillas,Sonora,Huatabampo
+559,Fondo de Aseguramiento Ganadero de Sonora Fags,Sonora,Hermosillo
+560,Fondo de Aseguramiento Agricola Certicampo,Chihuahua,Cuauhtemoc
+561,Fondo de Aseguramiento Agricola Foncospa,Veracruz,Boca del Rio
+562,Fondo de Aseguramiento Agricola Kayta,Sonora,Cajeme
+563,Fondo de Aseguramiento Agricola Administradores de Riesgos de Valle Hermoso,Tamaulipas,Valle Hermoso
+565,Fondo de Aseguramiento Agropecuario Fonasur,Veracruz,Boca del Rio
+566,Fondo de Aseguramiento Proteccion Ganadera Integral Ugrs,Sinaloa,Culiacan
+567,Fondo de Aseguramiento Agropecuario Cuauhnahuac,Guerrero,Iguala de la Independencia
+568,Fondo de Aseguramiento Agricola 22 de Octubre,Tamaulipas,Rio Bravo
+569,Fondo de Aseguramiento Agricola Empresarial de Cuauhtemoc,Chihuahua,Cuauhtemoc
+570,Fondo de Aseguramiento Agricola Las Yescas,Tamaulipas,Matamoros
+571,Fondo de Aseguramiento Agricola Leyva Cajeme,Sonora,Cajeme
+572,Fondo de Aseguramiento Agricola Jova,Sinaloa,Culiacan
+573,Fondo de Aseguramiento Agricola Sehilasa,Coahuila,Matamoros
+574,Fondo de Aseguramiento Agricola de la Region Cañera,Chiapas,Venustiano Carranza
+575,Fondo de Aseguramiento Agricola Sur de Sinaloa,Sinaloa,Mazatlan
+576,Fondo de Aseguramiento Acuicola Gran Mar Faagm,Sinaloa,Ahome
+577,Fondo de Aseguramiento Agropecuario de Los Ganaderos Unidos,Durango,Gomez Palacio
+578,Fondo de Aseguramiento Agricola Finacoc,Chihuahua,Cuauhtemoc
+579,Fondo de Aseguramiento Agricola Cebadero Mexiquense,Estado de Mexico,Axapusco
+580,Fondo de Aseguramiento Agricola Tierra Fertil,Veracruz,Cordoba
+581,Fondo de Aseguramiento Para Los Productores de Oaxaca,Oaxaca,Oaxaca de Juarez
+582,Fondo de Aseguramiento Los Arenales,Chihuahua,Ojinaga
+584,Fondo de Aseguramiento Agricola de Tabasco,Tabasco,Cardenas
+585,Fondo de Aseguramiento de Productores Region Vi Selva,Chiapas,Palenque
+586,Fondo de Aseguramiento Agricola la Honda,Zacatecas,Miguel Auza
+587,Fondo de Aseguramiento Agricola Hortalizas de la Laguna,Coahuila,San Pedro
+588,Fondo de Aseguramiento Agricola Helianthus,Hidalgo,Apan
+589,Fondo de Aseguramiento Agricola el Pikacho,Chihuahua,Namiquipa
+590,Fondo de Aseguramiento Agricola Tetl Calli Tlan,Jalisco,Tecalitlan
+591,Fondo de Aseguramiento Agricola de Costa Grande,Guerrero,Atoyac de Alvarez
+592,Fondo de Aseguramiento Agricola Hortifruticolas del Mayo,Sonora,Huatabampo
+593,Fondo de Aseguramiento Agropecuario Bandes,Veracruz,Xalapa
+594,Fondo de Aseguramiento Agropecuario Binni Xhooba,Oaxaca,Magdalena Tequisistlan
+595,Fondo de Aseguramiento Agricola Cabrera,Sinaloa,Sinaloa
+596,Fondo de Aseguramiento Agricola Centenario,Baja California,Mexicali
+597,Fondo de Aseguramiento Agricola la Abeja,Morelos,Cuautla
+598,Fondo de Aseguramiento Agricola Union de Cañeros de Tala Jalisco,Jalisco,Tala
+599,Fondo de Aseguramiento Agricola Revolucion,Chiapas,Villa Corzo
+600,Fondo de Aseguramiento Agricola Soncosur,Sonora,Hermosillo
+601,Fondo de Aseguramiento Agricola Queretano,Queretaro,El Marques
+602,Fondo de Aseguramiento Agricola Valle Buenaventura,Chihuahua,Buenaventura
+603,Fondo de Aseguramiento Agricola Genaro Estrada,Sinaloa,Guasave
+604,Fondo de Aseguramiento Agricola Paredones,Baja California,Mexicali
+605,Fondo de Aseguramiento Agropecuario y de Conexos Foapiac,Sonora,Cajeme
+606,Fondo de Aseguramiento Agricola Nuevo Ideal,Durango,Nuevo Ideal
+607,Fondo de Aseguramiento Agricola 10 Abril,Durango,Durango
+608,Fondo de Aseguramiento Agricola del Mineral del Centro,Zacatecas,Calera
+610,Fondo de Aseguramiento Agricola Santa Sofia,Tamaulipas,San Fernando
+611,Fondo de Aseguramiento Agricola el Oasis en el Desierto,Chihuahua,Ojinaga
+612,Fondo de Aseguramiento Agropecuario Casas Grandes,Chihuahua,Nuevo Casas Grandes
+613,Fondo de Aseguramiento Agricola Servicios de Aseguramiento Anec,Ciudad de Mexico,Alvaro Obregon
+614,Fondo de Aseguramiento Agropecuario Calamanda,Queretaro,El Marques
+615,Fondo de Aseguramiento Agricola Escala,Chihuahua,Cuauhtemoc
+616,Fondo de Aseguramiento Agricola la Division del Norte,Coahuila,San Pedro
+619,Fondo de Aseguramiento Agricola San Jeronimo,Chihuahua,Namiquipa
+620,Fondo de Aseguramiento Rural de Daños Protam,Tamaulipas,San Carlos
+621,Fondo de Aseguramiento Agricola Cocula,Jalisco,Cocula
+622,Fondo de Aseguramiento Ganadero Sukarne,Sinaloa,Culiacan
+623,Fondo de Aseguramiento Productores de Platano de Soconusco,Chiapas,Tapachula
+624,"Fondo Redsol-Agricola, Fondo de Aseguramiento",Ciudad de Mexico,Benito Juarez
+625,Fondo de Aseguramiento Agropecuario Ebano,San Luis Potosi,Ebano
+626,Fondo de Aseguramiento Agricola Cacalilao,Veracruz,Panuco
+627,Fondo de Aseguramiento Agricola el Porvenir,Zacatecas,Miguel Auza
+628,Fondo de Aseguramiento Agricola Mocaya,Chiapas,Tapachula
+629,Fondo de Aseguramiento Agricola Fipsa,Zacatecas,Sombrerete
+630,Fondo de Aseguramiento Agricola Union y Desarrollo,Veracruz,Ixhuatlan del Cafe
+631,Fondo de Aseguramiento Agricola Fragovi,Tamaulipas,San Fernando
+632,Fondo de Aseguramiento Agropecuario de la Selva Lacandona,Chiapas,Villaflores
+633,Fondo de Aseguramiento Agropecuario Proviagro,Morelos,Cuautla
+634,Fondo de Aseguramiento Agricola Capimva,Veracruz,Tlapacoyan
+635,Fondo de Aseguramiento Agricola Las Lolas,Tamaulipas,Tampico
+636,Fondo de Aseguramiento Agricola Alianza Para el Seguro Agropecuario,Michoacan,Morelia
+637,Fondo de Aseguramiento Agricola Alianza Msg,Sonora,Navojoa
+638,Fondo de Aseguramiento Agricola Pioneros de la Carranza,Baja California,Mexicali
+639,Fondo de Aseguramiento Agricola Tonalli,Veracruz,Actopan
+640,Fondo de Aseguramiento Agropecuario Las Tinajas,Chihuahua,Nuevo Casas Grandes
+641,Fondo de Aseguramiento Agricola Agrovaht,Tamaulipas,Valle Hermoso
+642,Fondo de Aseguramiento Cañero Cnc el Higo,Veracruz,El Higo
+643,Fondo de Aseguramiento Agricola San Sebastian,Sinaloa,Guasave
+644,Fondo de Aseguramiento Agropecuario Istmeño,Oaxaca,Heroica Ciudad de Juchitan de Zaragoza
+645,Fondo de Aseguramiento Agropecuario Agroseguros,Chiapas,Villaflores
+647,Fondo de Aseguramiento Agricola Produciendo Granos en Sonora Ep,Sonora,Cajeme
+648,Fondo de Aseguramiento Agricola del Citlaltepetl,Veracruz,Cordoba
+649,Fondo de Aseguramiento Agrícola Durapa,Sonora,Hermosillo
+650,Fondo de Aseguramiento Agricola Mirasaga,Sonora,Cajeme
+651,Fondo de Aseguramiento Agricola el Campo,Tamaulipas,Valle Hermoso
+652,Fondo de Aseguramiento Agricola Persat,Durango,Gomez Palacio
+654,Fondo de Aseguramiento Agricola Cañeros C.N.P.R. del Rio Mante,Tamaulipas,El Mante
+655,Fondo de Aseguramiento Agricola Segoza,Coahuila,Torreon
+656,Fondo de Aseguramiento Agricola Agrounion,Coahuila,San Pedro
+657,Fondo de Aseguramiento Ganadero Copome,Ciudad de Mexico,Cuauhtemoc
+658,Fondo de Aseguramiento Agricola la Trinidad,Guanajuato,Irapuato
+659,Fondo de Aseguramiento Avicola Uaaes,Sonora,Hermosillo
+660,Fondo de Aseguramiento Agricola el Agate,Chihuahua,Ahumada
+661,Fondo de Aseguramiento Agricola Productores de Cafe de Chiapas,Chiapas,Angel Albino Corzo
+662,Fondo de Aseguramiento Acuicola del Nainari,Sonora,Cajeme
+663,Fondo de Aseguramiento Agricola la Esperanza del Campo,Sinaloa,Guasave
+664,Fondo de Aseguramiento Agricola Region el Llano,Jalisco,San Gabriel
+665,Fondo de Aseguramiento Agricola Viticultores del Estado de Zacatecas,Zacatecas,Fresnillo
+667,Fondo de Aseguramiento Agricola Nueva Alianza,Coahuila,San Pedro
+668,Fondo de Aseguramiento Agricola Cañeros Unidos Asegurando el Progreso,Veracruz,Hueyapan de Ocampo
+669,Fondo de Aseguramiento Agricola Socios Unidos de Alianza Cerano,Michoacan,Angamacutiro
+670,Fondo de Aseguramiento Agricola Delegacion de Cañeros Pujiltic,Chiapas,Venustiano Carranza
+671,"Fondo de Aseguramiento Agricola Union de Cañeros Xicotencatl, Tamaulipas",Tamaulipas,Xicotencatl
+672,Fondo de Aseguramiento Ganadero Comercamp,Guerrero,Coyuca de Benitez
+673,Fondo de Aseguramiento Agricola Productores Unidos Alto Sur,Jalisco,La Barca
+674,Fondo de Aseguramiento Agricola Cañeros Cenecista Cuatotolapan,Veracruz,Hueyapan de Ocampo
+675,Fondo de Aseguramiento Agricola Agroguayalejo,Tamaulipas,El Mante
+676,Fondo de Aseguramiento Agropecuario el Triunfo de Los Pobres,Chiapas,Comitan de Dominguez
+678,Fondo de Aseguramiento Agricola Finca Monte Verde,Chiapas,Villaflores
+679,Fondo de Aseguramiento Agricola Paso del Norte,Chihuahua,Juarez
+680,Fondo de Aseguramiento Agricola Sicome Norte,Sonora,Navojoa
+681,Fondo de Aseguramiento Agricola Cañero de Tamaulipas,Tamaulipas,Gomez Farias
+682,Fondo de Aseguramiento Agricola Servaseg Agricola,Morelos,Tepalcingo
+683,Fondo de Aseguramiento Agropecuario Ruta de la Plata,Aguascalientes,Aguascalientes
+684,Fondo de Aseguramiento Agricola Los Laureles,Tamaulipas,Valle Hermoso
+685,Fondo de Aseguramiento Agricola de Productores de Sorgo de Oaxaca,Oaxaca,El Espinal
+686,Fondo de Aseguramiento Agricola Citricultores de la Region Noreste,Nuevo Leon,Montemorelos
+687,Fondo de Aseguramiento Ugrcamp,Campeche,Escarcega
+688,Fondo de Aseguramiento Rio Yaqui,Sonora,Cajeme
+689,Fondo de Aseguramiento Agropecuario el Nogalito,Chihuahua,Cuauhtemoc
+690,Fondo de Aseguramiento Proteccion Mutua Agropecuaria de la Laguna,Coahuila,Torreon
+691,Fondo de Aseguramiento Agricola del Oriente de Michoacan,Michoacan,Zitacuaro
+693,Fondo de Aseguramiento Agricola Chijol 17,Veracruz,Panuco
+694,Fondo de Aseguramiento Agricola Productores Cebaderos del Noreste,San Luis Potosi,Villa de Arriaga
+695,Fondo de Aseguramiento Agricola Satelital,Tamaulipas,Rio Bravo
+696,Fondo de Aseguramiento Agricola Valle de Tomatlan,Jalisco,Tomatlan
+697,Fondo de Aseguramiento Agricola Mexicali - San Luis,Sonora,San Luis Rio Colorado
+698,Fondo de Aseguramiento Agricola Choicense,Sinaloa,Choix
+699,Fondo de Aseguramiento Union Ganadera Regional de Durango,Durango,Durango
+700,Fondo de Aseguramiento Agricola de Nogal Fna,Sonora,Hermosillo
+701,Fondo de Aseguramiento Agricola Fopraso,Sonora,Cajeme
+702,Fondo de Aseguramiento Agricola Agrohelu,Tamaulipas,Valle Hermoso
+703,Fondo de Aseguramiento Kerendarhu,Queretaro,Pedro Escobedo
+704,Fondo de Aseguramiento Engordas Bovinas Denes,Nuevo Leon,Monterrey
+705,Fondo de Aseguramiento Agricola Sukmpo Seguro,Tamaulipas,Rio Bravo
+706,Fondo de Aseguramiento Pecuario del Sureste Mexicano,Chiapas,Tuxtla Gutierrez
+707,Fondo de Aseguramiento Aegbn,Nuevo Leon,Monterrey
+708,Fondo de Aseguramiento Agricola Fonaagro,Jalisco,La Barca
+709,Fondo de Aseguramiento Agricola Laguna Eurodrip,Coahuila,Matamoros
+710,Fondo de Aseguramiento Agropecuario del Sector Social del Estado de Durango,Durango,Durango
+711,Fondo de Aseguramiento Agricola Cafes de Mexico,Chiapas,Tuxtla Gutierrez
+712,Fondo de Aseguramiento Agricola Campo Fertil,Jalisco,Tlajomulco de Zuñiga
+713,Fondo de Aseguramiento Agropecuario Integral Agrosur,Chiapas,Villaflores
+714,Fondo de Aseguramiento Agricola Valle de Markazussa,Michoacan,Jose Sixto Verduzco
+715,Fondo de Aseguramiento Agricola Ocel,Tamaulipas,Tampico
+716,Fondo de Aseguramiento Agricola Productores de Caña C.N.C.,Tamaulipas,El Mante
+717,Fondo de Aseguramiento Ganadero la Prosperidad,Veracruz,Oluta
+719,Fondo de Aseguramiento Agricola Ejidos Amigos,Jalisco,Ayotlan
+720,Fondo de Aseguramiento Ganadero y Pecuario de Estado de Mexico,Estado de Mexico,Toluca
+721,"Productores Innovadores de Nayarit, Fondo de Aseguramiento Agropecuario y Rural",Nayarit,Tepic
+722,Fondo de Aseguramiento Agricola de Palmitas,Sinaloa,Angostura
+723,Fondo de Aseguramiento Agricola Tres Valles,Sinaloa,Culiacan
+724,Fondo de Aseguramiento Agricola Columbus,Tamaulipas,Altamira
+725,Fondo de Aseguramiento Agricola la Victoria,Tamaulipas,Rio Bravo
+726,Fondo de Aseguramiento Agricola San Antonio,Tamaulipas,Valle Hermoso
+727,Fondo de Aseguramiento Agro Mexico,Chiapas,Chiapa de Corzo
+728,Fondo de Aseguramiento Agricola Victoria,Sinaloa,Ahome
+729,Fondo de Aseguramiento del Grupo Veracarne,Veracruz,Boca del Rio
+730,Fondo de Aseguramiento Agricola Habelher,Tamaulipas,Tampico
+731,Fondo de Aseguramiento Agricola del Noroeste de Mexico,Sinaloa,Navolato
+732,Fondo de Aseguramiento Agricola la Providencia,Veracruz,Oluta
+733,Fondo de Aseguramiento Agricola y Ganadero Francisco Villa,Chihuahua,Hidalgo del Parral
+735,Fondo de Aseguramiento Agricola Brecha de Corpus,Tamaulipas,Tampico
+736,Fondo de Aseguramiento Agricola Cerro del Bernal,Tamaulipas,Aldama
+737,Fondo de Aseguramiento Agricola Peninsular,Campeche,Campeche
+738,Fondo de Aseguramiento Agricola Integracion Cooperativa,Guanajuato,Apaseo el Alto
+739,Fondo de Aseguramiento Agricola Inverplat,Veracruz,Tlapacoyan
+740,Fondo de Aseguramiento Agricola Agrocert,Jalisco,Autlan de Navarro
+741,Fondo de Aseguramiento Agricola la Labor,Tamaulipas,Valle Hermoso
+742,Fondo de Aseguramiento Agricola Faova,Coahuila,Torreon
+747,Fondo de Aseguramiento Agroindustrial y Mercantil,Sonora,Cajeme
+748,Fondo de Aseguramiento Agricola Agropaver,Veracruz,Perote
+749,Fondo de Aseguramiento Agricola la Salvación,Tamaulipas,Matamoros
+750,Fondo de Aseguramiento Agricola de Cañeros de Venustiano Carranza,Chiapas,Venustiano Carranza
+751,Fondo de Aseguramiento Agropecuario Karsan,Guerrero,Chilpancingo de Los Bravo
+752,Fondo de Aseguramiento Agricola Campo del Norte Seguro,Tamaulipas,Rio Bravo
+753,Fondo de Aseguramiento Agricola Segucaña del Ingenio el Potrero,Veracruz,Atoyac
+754,Fondo de Aseguramiento Agricola Gbg,Tamaulipas,Rio Bravo
+755,Fondo de Aseguramiento Agricola el Salto,Estado de Mexico,Toluca
+756,Fondo de Aseguramiento Agricola Campos del Bernal,Tamaulipas,Gonzalez
+757,Fondo de Aseguramiento Agricola del Rio Mocorito,Sinaloa,Salvador Alvarado
+758,Fondo de Aseguramiento Amhpac,Sinaloa,Culiacan
+759,Fondo de Aseguramiento Agropecuario de Aguascalientes,Aguascalientes,Jesus Maria
+761,Fondo de Aseguramiento Ganadero de la Region Costa Chiapaneca,Chiapas,Escuintla
+762,Fondo de Aseguramiento Agricola Cace,Tamaulipas,El Mante
+765,Fondo de Aseguramiento Agropecuario Revolucionario del Sur Emiliano Zapata,Guerrero,Chilpancingo de Los Bravo
+766,Fondo de Aseguramiento Agrícola el Seguro del Valle,Tamaulipas,Valle Hermoso
+769,Fondo de Aseguramiento Agricola Moctezuma,Chihuahua,Ahumada
+770,Fondo de Aseguramiento Agropecuario Capital,Chihuahua,Cuauhtemoc
+771,Fondo de Aseguramiento Agropecuario Rio Candelaria,Campeche,Carmen
+772,Fondo de Aseguramiento Agricola Costeños Unidos del Sureste,Chiapas,Tonala
+773,Fondo de Aseguramiento Agroindustrial 2050,Baja California,Mexicali
+775,Fondo de Aseguramiento Agricola Agrounidos de Tlaxcala,Tlaxcala,Calpulalpan
+777,Fondo de Aseguramiento Good Luck Risk,Chihuahua,Cuauhtemoc
+778,Fondo de Aseguramiento Peralta,Chihuahua,Ahumada
+779,Fondo de Aseguramiento Vinoramas,Sinaloa,Guasave
+781,Fondo de Aseguramiento Agrícola de la Cuenca del Papaloapan,Oaxaca,San Juan Bautista Tuxtepec
+783,Fondo de Aseguramiento Agropecuario Tecno Agro,Chiapas,Villaflores
+784,Fondo de Aseguramiento Solidario Aguascalientes,Aguascalientes,Aguascalientes
+785,Fondo de Aseguramiento Agropecuario Serviagro del Sureste,Campeche,Campeche
+786,Fondo de Aseguramiento Agrícola Horizonte Verde de Michoacan,Michoacan,Indaparapeo
+787,Fondo de Aseguramiento Territorio Oviachic,Sonora,Cajeme
+789,Fondo de Aseguramiento del Soconusco,Chiapas,Tapachula
+790,Fondo de Aseguramiento Agricola California,Baja California,Mexicali
+791,Fondo de Aseguramiento Agrícola Agro Chenes,Campeche,Hopelchen
+792,Fondo de Aseguramiento Agropecuario la Manada,Oaxaca,San Dionisio Ocotepec
+793,Fondo de Aseguramiento Agrícola Lol-Tún,Campeche,Hopelchen
+901,Seguros Comercial America S.A.,Ciudad de Mexico,La Magdalena Contreras
+902,Proteccion Agropecuaria Compañía de Seguros S.A.,Ciudad de Mexico,Benito Juarez
+903,General de Seguros S.A.,Sonora,Hermosillo
+904,Ace Seguros S.A.,Ciudad de Mexico,Miguel Hidalgo
+905,Torreon Sociedad Mutualista de Seguros,Coahuila,Torreon
+906,Mapfre Tepeyac,Estado de Mexico,Huixquilucan
+907,Seguros Sura S.A de C.V.,Ciudad de Mexico,Alvaro Obregon
+1001,Organismo Integrador Estatal de Fondo de Aseguramiento Agropecuario de Tamaulipas,Nayarit,Tepic
+1002,Organismo Integrador de Fondos de Aseguramiento del Estado de Guanajuato,Chihuahua,Chihuahua
+1003,Organismo Integrador de Fondos de Aseguramiento Agropecuario del Estado de Nayarit,Guanajuato,Villagran
+1004,Organismo Integrador de Fondos de Aseguramiento del Estado de Chihuahua,Puebla,Puebla
+1005,Organismo Integrador Estatal de Fondos de Aseguramiento de Hidalgo,Sinaloa,Navolato
+1006,O.F.S. Organismo Integrador de Fondos de Aseguramiento de Sonora,Chiapas,Tapachula
+1007,Organismo Integrador de Fondos Para el Aseguramiento del Estado de Sinaloa,Hidalgo,Singuilucan
+1008,Organismo Integrador de Fondos de Aseguramiento Agropecuarios del Estado de Jalisco,Tamaulipas,Rio Bravo
+1009,Organismo Integrador Estatal de Fondos de Aseguramiento de Michoacan,Sinaloa,Guasave
+1010,Organismo Integrador Estatal de Fondos de Aseguramiento de Baja California,Michoacan,Zamora
+1011,Organismo Integrador de Fondos de Aseguramiento Agropecuario del Estado de Puebla,Sinaloa,Guasave
+1012,Organismo Integrador Estatal de Fondos de Aseguramiento de Chiapas,Chiapas,Tapachula
+1100,Organismo Integrador Nacional de Fondos de Aseguramiento,Sinaloa,Guasave
+9217,Fondo de Aseguramiento Agricola Productores de Yuriria,Guanajuato,Yuriria
